@@ -6,5 +6,6 @@
   "name": "cloudflare-edge-tts",
   "main": "src/index.ts",
   "compatibility_date": "2026-04-10",
+  "account_id": "d4e4023bb3465d999ff9275d660589f0",
   "workers_dev": true
 }
